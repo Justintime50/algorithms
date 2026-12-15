@@ -16,7 +16,7 @@ Fizz or Buzz
 """
 
 
-ITERATIONS = int(os.getenv("ITERATIONS", 15))
+ITERATIONS = int(os.getenv("ITERATIONS", "15"))
 
 
 def generate_fizzbuzz():

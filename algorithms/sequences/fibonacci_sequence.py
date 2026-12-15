@@ -1,5 +1,5 @@
 import os
-from typing import Iterator
+from collections.abc import Iterator
 
 """
 FIBONACCI SEQUENCE
@@ -11,7 +11,7 @@ Usage: ITERATIONS=20 venv/bin/python fibonnaci_sequence.py
 """
 
 
-ITERATIONS = int(os.getenv("ITERATIONS", 20))
+ITERATIONS = int(os.getenv("ITERATIONS", "20"))
 
 
 def generate_fibonacci_sequence():

@@ -48,7 +48,7 @@ def test_iterate_fibonacci_sequence():
 def test_validate_iterations_valid_number():
     try:
         _validate_iterations()
-    except Exception as error:
+    except Exception as error:  # noqa: BLE001
         assert False, f"An exception was raised and should not have been. {error}"
 
 
