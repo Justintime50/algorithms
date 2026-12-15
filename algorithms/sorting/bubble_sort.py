@@ -1,5 +1,4 @@
 from datetime import datetime
-from typing import List
 
 """
 BUBBLE SORT
@@ -27,7 +26,7 @@ number is bigger so it thinks it's done.
 LIST = [3, 1, 5, 9, 7, 6, 2, 8, 4]
 
 
-def bubble_sort() -> List[int]:
+def bubble_sort() -> list[int]:
     """Bubble sort a list."""
     previous_index = 0
     next_index = 1

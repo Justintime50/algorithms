@@ -5,10 +5,6 @@ from collections import (
     Counter,
     defaultdict,
 )
-from typing import (
-    Dict,
-    List,
-)
 
 # Solve the daily Wordle puzzles from https://www.powerlanguage.co.uk/wordle/
 # Usage: venv/bin/python algorithms/sorting/wordle_solver.py
@@ -16,7 +12,7 @@ from typing import (
 # constants with the data that comes back.
 
 # Place letters here that were incorrect and cannot be used again
-DEAD_LETTERS: List[str] = []
+DEAD_LETTERS: list[str] = []
 
 # TODO: Prioritize words without repeat letters over those with repeats for guesses 1, 2, & 3
 
@@ -28,10 +24,10 @@ DEAD_LETTERS: List[str] = []
 #     'n': [0, 3],
 #     'c': [2],
 # }
-CORRECT_LETTERS_WRONG_POSITIONS: Dict[str, int] = {}
+CORRECT_LETTERS_WRONG_POSITIONS: dict[str, int] = {}
 
 # Place letters here that are verified correct (green background)
-VERIFIED_LETTERS: List[str] = ["", "", "", "", ""]
+VERIFIED_LETTERS: list[str] = ["", "", "", "", ""]
 
 
 """Do not edit code below this line!"""
@@ -96,7 +92,7 @@ def get_most_common(possible_words):
 def get_best_words(most_common_letters, possible_words):
     """Gets the best possible words to guess based on their weighted probability."""
     letter_probabilities = sorted(
-        list(set(most_common_letters) - set(DEAD_LETTERS_MINUS_VERIFIED)),
+        set(most_common_letters) - set(DEAD_LETTERS_MINUS_VERIFIED),
         key=lambda x: x[1],
         reverse=True,
     )

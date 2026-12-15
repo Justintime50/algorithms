@@ -13,10 +13,10 @@ authors = [{ name = "Justintime50" }]
 urls = { Homepage = "http://github.com/justintime50/algorithms" }
 optional-dependencies = { dev = [
     "bandit == 1.9.*",
-    "mypy == 1.18.*",
+    "mypy == 2.4.*",
     "pytest == 9.*",
     "pytest-cov == 7.*",
-    "ruff == 0.14.*",
+    "ruff == 0.17.*",
 ] }
 
 [tool.setuptools.packages.find]

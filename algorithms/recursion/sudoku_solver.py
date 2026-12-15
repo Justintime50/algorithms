@@ -1,8 +1,3 @@
-from typing import (
-    List,
-    Union,
-)
-
 # Fixes for mypy
 count_numbers_added: int
 count_numbers_backtracked: int
@@ -64,10 +59,10 @@ def solve_sudoku_puzzle():
         # if show_more.lower() != 'yes':
         #     raise Error('Skipped showing other solutions.')
     else:
-        raise Exception("No solution!")
+        raise Exception("No solution!")  # noqa: TRY002
 
 
-def _check_valid_number(y: int, x: int, n: int, grid: List[List[int]]):
+def _check_valid_number(y: int, x: int, n: int, grid: list[list[int]]):
     """Checks if a number is valid inside the row, column, and block.
 
     NOTE: y comes before x here based on how the grid is drawn, y being first.
@@ -90,7 +85,7 @@ def _check_valid_number(y: int, x: int, n: int, grid: List[List[int]]):
     return True
 
 
-def _solve_puzzle(grid: List[List[int]]) -> Union[List[List[int]], bool]:
+def _solve_puzzle(grid: list[list[int]]) -> list[list[int]] | bool:
     """Solves the puzzle recursively by checking if numbers are valid, updating the grid, and
     backtracking when necessary until a completed grid is built and returned.
     """

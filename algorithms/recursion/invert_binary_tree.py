@@ -48,14 +48,14 @@ def main() -> TreeNode:
 
     print("Original tree:")
     print_tree(tree)
-    print("")
+    print()
 
     # Send the entire tree to be inverted
     inverted_tree = invert_tree(tree)
 
     print("Inverted tree:")
     print_tree(inverted_tree)
-    print("")
+    print()
 
     return inverted_tree
 
